@@ -1,4 +1,3 @@
-# -ASP.NET-Core-And-Angular-Employee-Project
 Register new employee:
 
 ![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/ca7a06e7-195b-4a6c-b355-e552094e0c9e)
