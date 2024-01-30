@@ -1,4 +1,3 @@
-# Additional Features
 If there was a typo within the URL:
 
 ![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/217dd165-6277-4b23-83df-5526255c5401)
