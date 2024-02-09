@@ -1,3 +1,6 @@
 ## Welcome to the -ASP.NET-Core-And-Angular-Employee-Project wiki!
 
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/a7677c35-be5c-4560-8d60-c5833928bafa)
+![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/5ba3e679-0768-487a-b268-161e8ed23174)
+
+![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/ea9362c9-8a41-464e-b408-cff644e30ae4)
+
