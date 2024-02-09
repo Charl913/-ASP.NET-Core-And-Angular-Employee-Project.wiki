@@ -1,9 +1,3 @@
-Register new employee:
-
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/ca7a06e7-195b-4a6c-b355-e552094e0c9e)
-
-When Registered, the user will be redirected to the employees page.
-
 ![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/d618c9d7-7bbe-4606-af7d-558afdb2daae)
 
 View Details button: 
