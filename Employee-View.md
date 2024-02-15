@@ -18,7 +18,7 @@
 
 ![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/f44faebe-21eb-4d19-be98-19c9dba60c0c)
 
-If the log out button was pressed, then the user(Employee or Administrator) will be redirected to the log in page.
+If the log out button was pressed, the user(Employee or Administrator) will be redirected to the log in page.
 
 ![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/18f2e89f-65a3-45ef-b278-61feb76463be)
 
