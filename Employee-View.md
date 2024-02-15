@@ -1,30 +1,24 @@
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/d618c9d7-7bbe-4606-af7d-558afdb2daae)
+# Employee employees page:
 
-View Details button: 
+![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/119461ed-bf11-4942-9515-5adb479ae774)
 
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/e1cc555c-3c33-4ffd-875e-ce0cefcc4c42)
+## View details: 
 
-View Projects button:
+![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/355e26cd-e0a2-429c-88b3-d60880a434c4)
 
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/92169fc6-c906-47dd-9c61-b0f43cb4c146)
+## View projects:
 
-Add Projects button:
+![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/8d26ee7c-f9b6-4339-ab36-cada5b448d20)
 
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/48ccfa94-8178-46a3-988c-25f6db553a77)
+### View project:
 
-Updated Project Drag & Drop:
+![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/1b0d3ef2-cadc-4e44-886d-f94a17a2d0d4)
 
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/bc7eafb0-6afc-49e5-8f7e-997f4e65faba)
+## Log out:
 
-View Project button:
+![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/f44faebe-21eb-4d19-be98-19c9dba60c0c)
 
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/f8ee9e6c-7bd9-4c28-9fc6-5162e4095ceb)
+If the log out button was pressed, then the user(Employee or Administrator) will be redirected to the log in page.
 
+![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/18f2e89f-65a3-45ef-b278-61feb76463be)
 
-By default, when adding a project it is set to "Active Projects"
-If the user drags and drops the project to "Finished Projects" & press the save button (The backend will save the current state,
-otherwise if the save button was not pressed it will return to the previous state).
-
-If the logout button was pressed (the user will return to the login page): 
-
-![image](https://github.com/Charl913/-ASP.NET-Core-And-Angular-Employee-Project/assets/73072328/757f972e-ccad-4060-b116-bd4a54598f02)
